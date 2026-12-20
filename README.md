@@ -7,7 +7,7 @@
   <a href="https://github.com/cnoret/next-chapter/actions/workflows/tests.yml"><img src="https://github.com/cnoret/next-chapter/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
   <img src="https://img.shields.io/badge/python-3.11-blue" alt="Python 3.11">
   <img src="https://img.shields.io/badge/built%20with-Streamlit-ff4b4b" alt="Built with Streamlit">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
 </p>
 
 <p align="center">
@@ -237,4 +237,4 @@ Christophe Noret then took the project over alone and rebuilt most of it:
 
 ## ⚖️ License
 
-This project is licensed under the MIT License. See the [`LICENSE`](LICENSE) file for details.
+This project is licensed under MITNC-1.0 (MIT + No Claude). See the [`LICENSE`](LICENSE) file for details.

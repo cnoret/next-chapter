@@ -120,4 +120,4 @@ Next Chapter began as a group project, built in a few days by four people:
 [Requests](https://requests.readthedocs.io/) · [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/)
 """)
     st.link_button("Source code on GitHub", REPO, icon=":material/code:")
-    st.caption("Released under the MIT License.")
+    st.caption("Released under the MITNC-1.0 License (MIT + No Claude).")
